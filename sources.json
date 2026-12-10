@@ -1,13 +1,13 @@
 {
-  "version": "12.28.0",
+  "version": "12.29.0",
   "platforms": {
     "x86_64-linux": {
       "tarball": "pnpm-linux-x64.tar.gz",
-      "hash": "sha256-H/TbeeCz0CkYnnwa6OI+feHqATbxgOfof8uyg68eDuQ="
+      "hash": "sha256-pTtTb1NNEA0bHX50CUlZEL1SsgFKcxVq4d1GPbi2Hq8="
     },
     "aarch64-linux": {
       "tarball": "pnpm-linux-arm64.tar.gz",
-      "hash": "sha256-uh9ay4S5MeOPxScSUfjgZkCB4vospN423WQGPhVdRJE="
+      "hash": "sha256-Ytoa+aHyMjPJhxtVAc/FujgNmF+eWEAYhxMU1zWXgOI="
     }
   }
 }
